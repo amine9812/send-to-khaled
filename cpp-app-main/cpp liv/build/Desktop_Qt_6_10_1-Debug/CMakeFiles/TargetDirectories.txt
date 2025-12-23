@@ -1,0 +1,5 @@
+/home/steve/Documents/cpp-app-main/cpp liv/build/Desktop_Qt_6_10_1-Debug/CMakeFiles/delivery_app.dir
+/home/steve/Documents/cpp-app-main/cpp liv/build/Desktop_Qt_6_10_1-Debug/CMakeFiles/edit_cache.dir
+/home/steve/Documents/cpp-app-main/cpp liv/build/Desktop_Qt_6_10_1-Debug/CMakeFiles/rebuild_cache.dir
+/home/steve/Documents/cpp-app-main/cpp liv/build/Desktop_Qt_6_10_1-Debug/CMakeFiles/delivery_app_autogen_timestamp_deps.dir
+/home/steve/Documents/cpp-app-main/cpp liv/build/Desktop_Qt_6_10_1-Debug/CMakeFiles/delivery_app_autogen.dir
